@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+.liquid-header {
+    position: fixed;
+    width: 100%;
+    height: 10%;
+    z-index: 1000;
+    background: rgba(154, 155, 156, 0.4);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.logo {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    margin: 0px 100px;
+}
+
+.nav-links {
+    margin: 0px 100px;
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(53, 53, 53);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.hero-section {
+    position: relative;
+    top: 100px;
+    display: flex;
+    margin: 0px 200px;
+    justify-content: start;
+    align-items: center;
+    height: 100vh;
+}
+
+.section {
+    display: flex;
+}
+
+.section .right {
+    margin: 0px 300px;
+}
+
+.left {
+    width: 700px;
+    margin: 0px -100px;
+}
+
+.section small {
+    font-size: 20px;
+    color: aqua;
+}
+
+.section h1 {
+    font-size: 70px;
+    font-family: 'Poppins', sans-serif;
+    color: rgb(10, 6, 6);
+}
+
+.section button {
+    padding: 20px 40px;
+    border: none;
+    background: rgb(0, 204, 255);
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgb(0, 204, 255);
+    color: #fff;
+    font-size: 20px;
+}
+
+.Info .con {
+    display: flex;
+    gap: 50px;
+    margin: 0px 100px;
+    height: 250px;
+}
+
+.natija {
+    display: flex;
+    gap: 50px;
+}
+
+.con h1 {
+    font-family: 'Poppins', sans-serif;
+    width: 500px;
+    color: rgb(26, 25, 25);
+}
+
+.oquvchilar,
+.kurslar,
+.ustozlar {
+    width: 200px;
+}
+
+
+.ustozlar h2 {
+    color: rgb(0, 174, 255);
+    font-size: 33px;
+}
+
+.kurslar h2 {
+    color: rgb(0, 174, 255);
+    font-size: 33px;
+
+}
+
+.oquvchilar h2 {
+    color: rgb(0, 174, 255);
+    font-size: 33px;
+
+}
+
+.oquvchilar p {
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+.kurslar p {
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+.ustozlar p {
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+.card1 {
+    display: flex;
+    justify-content: space-evenly;
+    height: 100vh;
+}
+
+.left-card {
+    width: 700px;
+    height: 450px;
+    border-radius: 25px;
+    padding: 20px 20px;
+    background: rgba(0, 153, 255, 0.753);
+    color: #fff;
+
+}
+
+.right-card {
+    border: 1px solid black;
+    width: 700px;
+    height: 450px;
+    border-radius: 25px;
+    padding: 20px 20px;
+    background: rgba(0, 0, 0, 0.904);
+    color: #fff;
+}
+
+.left-card i {
+    font-size: 100px;
+    padding-bottom: 120px;
+}
+
+.left-card h1 {
+    font-family: monospace;
+    font-size: 33px;
+    padding-bottom: 30px;
+}
+
+.left-card p {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff9f;
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+
+.left-card a {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #fff;
+    transition: 0.3s;
+
+}
+
+.left-card a:hover {
+    background: #ecebeb;
+    color: rgba(0, 153, 255, 0.753);
+    transition: 0.3s;
+}
+
+.right-card i {
+    font-size: 100px;
+    padding-bottom: 120px;
+}
+
+.right-card h1 {
+    font-family: monospace;
+    font-size: 33px;
+    padding-bottom: 30px;
+}
+
+.right-card p {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff9f;
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+
+.right-card a {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #fff;
+    transition: 0.3s;
+
+}
+
+.right-card a:hover {
+    color: rgba(0, 0, 0, 0.904);
+    transition: 0.3s;
+    background-color: #fff;
+}
+
+.banner-container {
+    width: 97%;
+    height: 450px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 16px;
+    margin: 0px 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.banner-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    /* Dastlabki silliqlik uchun */
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    background: linear-gradient(transparent, rgba(15, 23, 42, 0.9));
+    color: #ffffff;
+}
+
+.slide-overlay h2 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.banner-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: #475569;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dot.active {
+    background-color: #38bdf8;
+    width: 32px;
+    border-radius: 6px;
+}
+
+.why {
+    border: none;
+    margin: 150px 40px;
+    padding-top: 30px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, blue, rgb(1, 73, 101), rgb(0, 0, 86));
+    color: #fff;
+    width: 95%;
+    height: 40vh;
+}
+
+.box {
+    margin: 50px 30px;
+}
+
+.box small {
+    letter-spacing: 2px;
+    color: #38bdf8;
+}
+
+.box h1 {
+    font-weight: 900;
+    font-family: 'Poppins', sans-serif;
+    padding-bottom: 20px;
+}
+
+.box button {
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    background: #38bdf8;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+
+}
+
+.box button:hover {
+    background: white;
+    color: #38bdf8;
+    transition: 0.3s;
+}
+
+.jobs {
+    background: rgb(16, 18, 27);
+}
+
+.job-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 50px 100px;
+
+}
+
+.DevOps {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    background: #161b22;
+    /* Kartaning ichki foni */
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+    color: #fff;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid #00f3ff;
+    /* Neon chizig'i */
+    margin-bottom: 30px;
+    /* NEON EFFEKTI (box-shadow) */
+    /* Birinchi ikkitasi ichki va tashqi yaqin yorug'lik, keyingilari uzoqroqqa tarqaladigan neon */
+    box-shadow: inset 0 0 10px #00f3ff,
+        inset 0 0 10px #00f3ff,
+        inset 0 0 1 #00f3ff,
+        inset 0 0 15px #00f3ff;
+
+    transition: 0.5s ease;
+    /* Sichqoncha olib kelgandagi silliq o'tish */
+}
+
+.DevOps:hover {
+    box-shadow: inset 0 0 20px #00f3ff,
+        inset 0 0 40px #00f3ff,
+        inset 0 0 60px #00f3ff;
+    ;
+    transform: scale(1.03);
+}
+
+
+.job-top{
+    margin: 0px 100px;
+    color: #FFf;
+}
+
+.job-top h1{
+    font-size: 50px;
+    font-weight: 900;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 30px;
+}
+
+.job-top p{
+    color: gray;
+}
+
+.job-nav{
+    display: flex;
+    gap: 50px;
+    margin: 20px 100px;
+    
+}
+
+.job-nav a{
+    text-decoration: none;
+    color: white;
+    border: 3px solid rgb(0, 174, 255);
+    padding: 10px 20px;
+    border-radius: 15px;
+    color: rgb(0, 174, 255);
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;    
+    transition: 0.3s;
+
+}
+
+.job-nav a:hover{
+    background: rgb(0, 174, 255);
+    transition: 0.3s;
+    color: #fff;
+}

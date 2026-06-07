@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohirdev Clone</title>
+  <link rel="stylesheet" href="clone.css">
+  <!-- Font Awesome ikonkalari uchun -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVIGATSIYA -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="#">mohir<span>dev</span></a>
+      </div>
+      <nav class="nav-menu">
+        <a href="#" class="active">Kurslar</a>
+        <a href="#">Mohirbootcamp</a>
+        <a href="#">Biznes uchun</a>
+      </nav>
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Nima o'rganmoqchisiz?">
+      </div>
+      <div class="auth-buttons">
+        <button class="btn-login">Kirish</button>
+        <button class="btn-register">Ro'yxatdan o'tish</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>Zamonaviy kasblarni <br><span>Mohirdev</span> bilan o'rganing</h1>
+        <p>O'zbekistondagi eng yetakchi mutaxassislar tomonidan yaratilgan amaliy video kurslar platformasi. Hoziroq boshlang!</p>
+        <div class="hero-cta">
+          <button class="btn-primary">Kurslarni ko'rish</button>
+          <button class="btn-secondary"><i class="fa fa-play"></i> Platforma haqida</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Bu yerga Mohirdev asosiy rasmini qo'yishingiz mumkin -->
+        <div class="hero-placeholder-art">
+          <div class="circle-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KURSLAR SECTION -->
+  <section class="courses">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ommabop Kurslar</h2>
+        <a href="#" class="see-all">Barchasini ko'rish <i class="fa fa-arrow-right"></i></a>
+      </div>
+
+      <div class="courses-grid">
+        <!-- 1-Kurs Card (Siz so'ragan DevOps uslubida) -->
+        <div class="course-card devops-theme">
+          <div class="card-content">
+            <span class="author">Eldor Po'latov</span>
+            <h3 class="title">DevOps asoslari</h3>
+            <a href="#" class="btn-more">
+              BATAFSIL <i class="fa fa-arrow-right-long"></i>
+            </a>
+          </div>
+          <div class="card-shape"></div>
+        </div>
+
+        <!-- 2-Kurs Card (Klassik dizayn) -->
+        <div class="course-card standard-theme">
+          <div class="card-banner">
+            <span class="badge">Sotuvda</span>
+          </div>
+          <div class="card-body">
+            <span class="author">Samar Badriddinov</span>
+            <h3 class="title">JavaScript To'liq Kurs</h3>
+            <div class="card-rating">
+              <i class="fa fa-star text-warning"></i> 4.9 (420 ta sharh)
+            </div>
+            <div class="card-footer">
+              <span class="price">450,000 UZS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Kurs Card (Klassik dizayn) -->
+        <div class="course-card standard-theme">
+          <div class="card-banner font-python">
+            <span class="badge">Yangilandi</span>
+          </div>
+          <div class="card-body">
+            <span class="author">Anvar Narzullayev</span>
+            <h3 class="title">Python: Sun'iy Intellekt</h3>
+            <div class="card-rating">
+              <i class="fa fa-star text-warning"></i> 5.0 (980 ta sharh)
+            </div>
+            <div class="card-footer">
+              <span class="price">500,000 UZS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

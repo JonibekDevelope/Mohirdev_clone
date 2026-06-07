@@ -1,0 +1,318 @@
+/* O'zgaruvchilar va umumiy stillar */
+:root {
+  --bg-dark: #030a16;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --primary-color: #0077ff;
+  --border-radius: 16px;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* NAVBAR STILLARI */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 15px 0;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--primary-color);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  margin-right: 25px;
+  transition: var(--transition);
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+  color: var(--primary-color);
+}
+
+.search-bar {
+  position: relative;
+  width: 300px;
+}
+
+.search-bar i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 12px 8px 38px;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  outline: none;
+}
+
+.auth-buttons .btn-login {
+  background: none;
+  border: none;
+  color: #475569;
+  font-weight: 600;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.auth-buttons .btn-register {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.auth-buttons .btn-register:hover {
+  background-color: #005ce6;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: 80px 0;
+  background: radial-gradient(circle at 80% 20%, #e0f2fe 0%, #f8fafc 50%);
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: var(--primary-color);
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+.hero-cta button {
+  padding: 12px 25px;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  margin-right: 15px;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #005ce6;
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.hero-image {
+  position: relative;
+  width: 450px;
+  height: 350px;
+}
+
+.circle-glow {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(45deg, #0077ff, #00ffcc);
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.3;
+  position: absolute;
+  top: 10%;
+  left: 20%;
+}
+
+/* KURSLAR PANELI */
+.courses {
+  padding: 60px 0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.see-all {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* CARDS STYLES */
+.course-card {
+  background-color: var(--bg-card);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  transition: var(--transition);
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Dark/DevOps Card variant (Siz yuborgan rasm bo'yicha) */
+.devops-theme {
+  position: relative;
+  background: radial-gradient(circle at top left, #0b223a, #040f1c);
+  height: 350px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 119, 255, 0.2);
+}
+
+.devops-theme .author { color: #94a3b8; font-size: 14px; }
+.devops-theme .title { color: #ffffff; font-size: 26px; margin-top: 5px; }
+.devops-theme .btn-more {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.devops-theme .card-shape {
+  position: absolute;
+  bottom: -20px;
+  right: -10px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+/* Standart oq rangli card variantlari */
+.standard-theme .card-banner {
+  height: 180px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  padding: 15px;
+}
+
+.standard-theme .font-python {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.badge {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  backdrop-filter: blur(5px);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body .author { color: #64748b; font-size: 13px; }
+.card-body .title { font-size: 20px; margin: 5px 0 10px 0; color: #0f172a; }
+.card-rating { color: #f59e0b; font-size: 14px; margin-bottom: 15px; }
+.card-footer {
+  border-top: 1px solid #f1f5f9;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price { font-weight: 700; color: #0f172a; font-size: 18px; }
+
+/* RESPONSIVE (Mobil qurilmalar uchun) */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-image {
+    display: none;
+  }
+  .nav-menu, .search-bar {
+    display: none; /* Mobil menyu soddalashtirildi */
+  }
+}
